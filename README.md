@@ -1,11 +1,11 @@
-# A hybrid Chebyshev-Tucker tensor format for approximation of multivariate functions
+# A Hybrid Chebyshev–Tucker Tensor Format for Approximation of Multivariate Functions
 
-[![][doi-badge]][doi-link]
+[![DOI][doi-badge]][doi-link]
 [![][arxiv-badge]][arxiv-link]
 [![][code-badge]][code-link]
 
-[doi-badge]: https://img.shields.io/badge/DOI-10.48550/arXiv.2503.01696-blue
-[doi-link]: https://doi.org/10.48550/arXiv.2503.01696
+[doi-badge]: https://img.shields.io/static/v1?label=DOI&message=10.1137%2F25M1812713&color=blue
+[doi-link]: https://doi.org/10.1137/25M1812713
 
 [arxiv-badge]: https://img.shields.io/badge/arxiv-2503.01696-red
 [arxiv-link]: https://arxiv.org/abs/2503.01696
@@ -13,11 +13,12 @@
 [code-badge]: https://img.shields.io/badge/MATLAB-≥R2022a-blue.svg
 [code-link]: https://www.mathworks.com/products/matlab.html
 
-This repository contains the code to reproduce the results of the following paper:
+This repository contains the code and data to reproduce the results of the published article.
 
-Peter Benner, Boris N. Khoromskij, Venera Khoromskaia and Bonan Sun<br>
-*A hybrid Chebyshev-Tucker tensor format for approximation of multivariate functions*<br>
-arXiv prerint, [arXiv:2503.01696]([arxiv-link]), 2025, https://doi.org/10.48550/arXiv.2503.01696
+Peter Benner, Boris N. Khoromskij, Venera Khoromskaia, and Bonan Sun<br>
+*A Hybrid Chebyshev–Tucker Tensor Format for Approximation of Multivariate Functions*<br>
+*SIAM Journal on Scientific Computing*, 48(6), A3265–A3292, 2026.<br>
+[SIAM article](https://epubs.siam.org/doi/full/10.1137/25M1812713) · [arXiv preprint][arxiv-link]
 
 ## Requirements
 This code requires MATLAB version R2022a or later and the [Chebfun](https://www.chebfun.org/) package being installed. See the instructions there for details.
